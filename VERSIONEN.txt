@@ -1,7 +1,7 @@
 # Aktuelle Fassungen der Skills. Aufbau je Zeile: Skill | Version | Datum | Was neu ist
 # Diese Datei wird automatisch erzeugt. Nicht von Hand ändern.
 branding | 2.0.1 | 2026-11-19 | Der Skill meldet künftig selbst, wenn es eine neuere Fassung gibt.
-buero-und-wirtschaftlichkeit | 2.0.1 | 2026-11-19 | Der Skill meldet künftig selbst, wenn es eine neuere Fassung gibt.
+buero-und-wirtschaftlichkeit | 2.0.2 | 2026-12-08 | Liegt dein Postfach bei IONOS & Co., erklärt der Skill jetzt den Umzug zu Google Workspace, weil Gmail den Abruf fremder Postfächer im Januar 2027 abschaltet.
 content-berater | 1.0.1 | 2026-11-19 | Der Skill meldet künftig selbst, wenn es eine neuere Fassung gibt.
 contentplaner | 2.0.1 | 2026-11-19 | Der Skill meldet künftig selbst, wenn es eine neuere Fassung gibt.
 hosting-anbindung | 1.0.1 | 2026-11-19 | Der Skill meldet künftig selbst, wenn es eine neuere Fassung gibt.
